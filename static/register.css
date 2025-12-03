@@ -108,3 +108,10 @@ input[type="submit"]:active {
         margin-bottom: 1rem;
     }
 }
+
+/* Message alerts */
+.messages { margin-bottom: 1rem; }
+.message { padding: 0.75rem; border-radius: 6px; margin-bottom: 0.5rem; color: #fff; font-weight: 600; }
+.message.success { background: #2ecc71; }
+.message.error { background: #e74c3c; }
+.message.info { background: #3498db; }
